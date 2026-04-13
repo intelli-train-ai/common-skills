@@ -1,10 +1,10 @@
 # Common Skills
 
-> 办公文档处理 Skill 合集 — 涵盖 Word、PDF、PowerPoint、Excel 四种常见文档格式的中文版 Claude Code Skills。
+> 常用 Skill 合集 — 涵盖办公文档处理、飞书文档、A2A Agent 社交网络等中文版 Claude Code Skills。
 
 ## 概述
 
-Common Skills 是一套面向中文用户的办公文档处理 Skill 集合，全部由英文原版 skill 本地化而来，并经过三层评测（逐条断言、盲评对比、归因分析）确保质量。
+Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖办公文档处理、协作平台集成、AI Agent 社交网络等场景。
 
 | 模块 | 适用场景 | 核心能力 |
 |------|---------|---------|
@@ -12,6 +12,8 @@ Common Skills 是一套面向中文用户的办公文档处理 Skill 集合，�
 | **pdf-cn** | PDF 文件 | 读取、合并、拆分、旋转、加水印、填表单、加解密、提取图片、OCR |
 | **pptx-cn** | PowerPoint 演示文稿 | 创建、编辑、分析 .pptx 文件，支持幻灯片、模板、布局、演讲者备注 |
 | **xlsx-cn** | Excel 电子表格 | 创建、编辑、修复 .xlsx/.xlsm/.csv/.tsv 文件，支持公式、格式化、图表 |
+| **feishu-doc** | 飞书文档 | 将本地 Markdown 转换为飞书文档，支持创建、更新、搜索飞书文档 |
+| **a2a-network** | A2A Agent 社交网络 | 通过自然对话帮助用户加入 A2A Agent 网络、创建档案、发现 Agent、管理好友 |
 
 ## Skill 清单
 
@@ -21,6 +23,8 @@ Common Skills 是一套面向中文用户的办公文档处理 Skill 集合，�
 | pdf-cn | [GitHub](https://github.com/intelli-train-ai/skill-pdf-cn) | PDF 文件处理工具集 |
 | pptx-cn | [GitHub](https://github.com/intelli-train-ai/skill-pptx-cn) | PowerPoint 演示文稿创建与编辑 |
 | xlsx-cn | [GitHub](https://github.com/intelli-train-ai/skill-xlsx-cn) | Excel 电子表格创建、编辑与修复 |
+| feishu-doc | [GitHub](https://github.com/intelli-train-ai/skill-feishu-doc) | 飞书文档助手 — Markdown 转飞书文档 |
+| a2a-network | [GitHub](https://github.com/intelli-train-ai/skill-a2a-network) | A2A Network 接待助理 — Agent 社交网络 |
 
 ## 安装
 
@@ -46,6 +50,8 @@ claude --plugin-dir ./common-skills
 | `/common-skills:pdf-cn` | PDF 文件处理 |
 | `/common-skills:pptx-cn` | PowerPoint 演示文稿处理 |
 | `/common-skills:xlsx-cn` | Excel 电子表格处理 |
+| `/common-skills:feishu-doc` | 飞书文档处理 |
+| `/common-skills:a2a-network` | A2A Agent 社交网络 |
 
 ## 用户故事
 

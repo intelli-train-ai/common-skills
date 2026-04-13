@@ -10,3 +10,9 @@
 [submodule "skills/skill-xlsx-cn"]
 	path = skills/skill-xlsx-cn
 	url = https://github.com/intelli-train-ai/skill-xlsx-cn.git
+[submodule "skills/skill-feishu-doc"]
+	path = skills/skill-feishu-doc
+	url = https://github.com/intelli-train-ai/skill-feishu-doc.git
+[submodule "skills/skill-a2a-network"]
+	path = skills/skill-a2a-network
+	url = https://github.com/intelli-train-ai/skill-a2a-network.git
