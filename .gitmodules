@@ -1,0 +1,12 @@
+[submodule "skills/skill-docx-cn"]
+	path = skills/skill-docx-cn
+	url = https://github.com/intelli-train-ai/skill-docx-cn.git
+[submodule "skills/skill-pdf-cn"]
+	path = skills/skill-pdf-cn
+	url = https://github.com/intelli-train-ai/skill-pdf-cn.git
+[submodule "skills/skill-pptx-cn"]
+	path = skills/skill-pptx-cn
+	url = https://github.com/intelli-train-ai/skill-pptx-cn.git
+[submodule "skills/skill-xlsx-cn"]
+	path = skills/skill-xlsx-cn
+	url = https://github.com/intelli-train-ai/skill-xlsx-cn.git
