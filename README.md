@@ -21,6 +21,7 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | **obsidian-cn** | Obsidian 笔记 | 操作 Obsidian 笔记库（纯 Markdown），通过 obsidian-cli 自动化 |
 | **youtube-factory-cn** | YouTube 视频生成 | 从单一 prompt 生成完整 YouTube 视频：脚本、配音、素材、字幕、缩略图 |
 | **claude-code-memory-cn** | 分层内存工作流 | 设置与维护 Claude Code 风格的分层内存：CLAUDE.md 规则、会话内存、持久内存 |
+| **devops-automation-pack-cn** | DevOps 自动化 | 现代部署的完整 DevOps 自动化工具包 |
 
 ## Skill 清单
 
@@ -39,10 +40,11 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | obsidian-cn | [GitHub](https://github.com/intelli-train-ai/skill-obsidian-cn) | Obsidian 笔记库操作与自动化 |
 | youtube-factory-cn | [GitHub](https://github.com/intelli-train-ai/skill-youtube-factory-cn) | YouTube 视频一键生成 |
 | claude-code-memory-cn | [GitHub](https://github.com/intelli-train-ai/skill-claude-code-memory-cn) | Claude Code 分层内存工作流 |
+| devops-automation-pack-cn | [GitHub](https://github.com/intelli-train-ai/skill-devops-automation-pack-cn) | DevOps 部署自动化工具包 |
 
 ## 安装
 
-本仓库是一个 Claude Code Plugin，包含全部 13 个中文版 skill。
+本仓库是一个 Claude Code Plugin，包含全部 14 个中文版 skill。
 
 ### 手动安装
 
@@ -73,6 +75,7 @@ claude --plugin-dir ./common-skills
 | `/common-skills:obsidian-cn` | Obsidian 笔记自动化 |
 | `/common-skills:youtube-factory-cn` | YouTube 视频生成 |
 | `/common-skills:claude-code-memory-cn` | 分层内存工作流 |
+| `/common-skills:devops-automation-pack-cn` | DevOps 部署自动化 |
 
 ## 用户故事
 

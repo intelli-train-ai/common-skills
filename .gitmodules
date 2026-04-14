@@ -37,3 +37,6 @@
 [submodule "skills/skill-claude-code-memory-cn"]
 	path = skills/skill-claude-code-memory-cn
 	url = https://github.com/intelli-train-ai/skill-claude-code-memory-cn.git
+[submodule "skills/skill-devops-automation-pack-cn"]
+	path = skills/skill-devops-automation-pack-cn
+	url = https://github.com/intelli-train-ai/skill-devops-automation-pack-cn.git
