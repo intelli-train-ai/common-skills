@@ -1,10 +1,10 @@
 # Common Skills
 
-> 常用 Skill 合集 — 涵盖办公文档处理、飞书文档、A2A Agent 社交网络等中文版 Claude Code Skills。
+> 常用 Skill 合集 — 涵盖办公文档处理、飞书文档、A2A Agent 社交网络、GitHub PR 审查等中文版 Claude Code Skills。
 
 ## 概述
 
-Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖办公文档处理、协作平台集成、AI Agent 社交网络等场景。
+Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖办公文档处理、协作平台集成、AI Agent 社交网络、代码审查等场景。
 
 | 模块 | 适用场景 | 核心能力 |
 |------|---------|---------|
@@ -14,6 +14,7 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | **xlsx-cn** | Excel 电子表格 | 创建、编辑、修复 .xlsx/.xlsm/.csv/.tsv 文件，支持公式、格式化、图表 |
 | **feishu-doc** | 飞书文档 | 将本地 Markdown 转换为飞书文档，支持创建、更新、搜索飞书文档 |
 | **a2a-network** | A2A Agent 社交网络 | 通过自然对话帮助用户加入 A2A Agent 网络、创建档案、发现 Agent、管理好友 |
+| **review-github-pr-cn** | GitHub PR 审查 | 拉取 PR 差异，并行调度 3 个 agent（正确性/规范合规/效率）审查代码并生成评审评论 |
 
 ## Skill 清单
 
@@ -25,10 +26,11 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | xlsx-cn | [GitHub](https://github.com/intelli-train-ai/skill-xlsx-cn) | Excel 电子表格创建、编辑与修复 |
 | feishu-doc | [GitHub](https://github.com/intelli-train-ai/skill-feishu-doc) | 飞书文档助手 — Markdown 转飞书文档 |
 | a2a-network | [GitHub](https://github.com/intelli-train-ai/skill-a2a-network) | A2A Network 接待助理 — Agent 社交网络 |
+| review-github-pr-cn | [GitHub](https://github.com/intelli-train-ai/skill-review-github-pr-cn) | GitHub PR 并行多 agent 代码审查 |
 
 ## 安装
 
-本仓库是一个 Claude Code Plugin，包含全部 4 个办公文档处理 skill。
+本仓库是一个 Claude Code Plugin，包含全部 7 个中文版 skill。
 
 ### 手动安装
 
@@ -52,6 +54,7 @@ claude --plugin-dir ./common-skills
 | `/common-skills:xlsx-cn` | Excel 电子表格处理 |
 | `/common-skills:feishu-doc` | 飞书文档处理 |
 | `/common-skills:a2a-network` | A2A Agent 社交网络 |
+| `/common-skills:review-github-pr-cn` | GitHub PR 代码审查 |
 
 ## 用户故事
 
@@ -78,6 +81,12 @@ claude --plugin-dir ./common-skills
 > "给腾讯做一个未来三年的财务预测模型，收入年增长 20%，毛利率 50%，用蓝色标记输入值，黑色标记公式。"
 
 **xlsx-cn** 遵循业界财务建模规范（颜色编码、数字格式、公式结构），输出专业级 Excel 模型。
+
+### GitHub PR 代码审查
+
+> "审查一下 github.com/intelli-train-ai/meta-skills/pull/3 这个 PR，重点关注正确性和规范合规性。"
+
+**review-github-pr-cn** 自动拉取 PR 差异、运行 lint 工具，并行启动 3 个子 agent（正确性 / 规范合规 / 效率）对代码变更做深度审查，最后汇总生成 GitHub 评审评论草稿。
 
 ## 设计原则
 

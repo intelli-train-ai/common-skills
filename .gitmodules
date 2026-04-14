@@ -16,3 +16,6 @@
 [submodule "skills/skill-a2a-network"]
 	path = skills/skill-a2a-network
 	url = https://github.com/intelli-train-ai/skill-a2a-network.git
+[submodule "skills/skill-review-github-pr-cn"]
+	path = skills/skill-review-github-pr-cn
+	url = https://github.com/intelli-train-ai/skill-review-github-pr-cn.git
