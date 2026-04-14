@@ -1,10 +1,10 @@
 # Common Skills
 
-> 常用 Skill 合集 — 涵盖办公文档处理、飞书文档、A2A Agent 社交网络、GitHub PR 审查等中文版 Claude Code Skills。
+> 常用 Skill 合集 — 涵盖办公文档处理、飞书文档、A2A Agent 社交网络、GitHub PR 审查、互动小说引擎等中文版 Claude Code Skills。
 
 ## 概述
 
-Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖办公文档处理、协作平台集成、AI Agent 社交网络、代码审查等场景。
+Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖办公文档处理、协作平台集成、AI Agent 社交网络、代码审查、互动小说引擎等场景。
 
 | 模块 | 适用场景 | 核心能力 |
 |------|---------|---------|
@@ -15,6 +15,7 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | **feishu-doc** | 飞书文档 | 将本地 Markdown 转换为飞书文档，支持创建、更新、搜索飞书文档 |
 | **a2a-network** | A2A Agent 社交网络 | 通过自然对话帮助用户加入 A2A Agent 网络、创建档案、发现 Agent、管理好友 |
 | **review-github-pr-cn** | GitHub PR 审查 | 拉取 PR 差异，并行调度 3 个 agent（正确性/规范合规/效率）审查代码并生成评审评论 |
+| **story-time-cn** | 互动小说引擎 | 在对话中体验"选择你自己的冒险"交互式小说，提供预制故事与构建自定义故事的框架 |
 
 ## Skill 清单
 
@@ -27,10 +28,11 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | feishu-doc | [GitHub](https://github.com/intelli-train-ai/skill-feishu-doc) | 飞书文档助手 — Markdown 转飞书文档 |
 | a2a-network | [GitHub](https://github.com/intelli-train-ai/skill-a2a-network) | A2A Network 接待助理 — Agent 社交网络 |
 | review-github-pr-cn | [GitHub](https://github.com/intelli-train-ai/skill-review-github-pr-cn) | GitHub PR 并行多 agent 代码审查 |
+| story-time-cn | [GitHub](https://github.com/intelli-train-ai/skill-story-time-cn) | StoryTime 交互式小说引擎 |
 
 ## 安装
 
-本仓库是一个 Claude Code Plugin，包含全部 7 个中文版 skill。
+本仓库是一个 Claude Code Plugin，包含全部 8 个中文版 skill。
 
 ### 手动安装
 
@@ -55,6 +57,7 @@ claude --plugin-dir ./common-skills
 | `/common-skills:feishu-doc` | 飞书文档处理 |
 | `/common-skills:a2a-network` | A2A Agent 社交网络 |
 | `/common-skills:review-github-pr-cn` | GitHub PR 代码审查 |
+| `/common-skills:story-time-cn` | StoryTime 互动小说引擎 |
 
 ## 用户故事
 
@@ -87,6 +90,12 @@ claude --plugin-dir ./common-skills
 > "审查一下 github.com/intelli-train-ai/meta-skills/pull/3 这个 PR，重点关注正确性和规范合规性。"
 
 **review-github-pr-cn** 自动拉取 PR 差异、运行 lint 工具，并行启动 3 个子 agent（正确性 / 规范合规 / 效率）对代码变更做深度审查，最后汇总生成 GitHub 评审评论草稿。
+
+### 互动小说
+
+> "我想玩一个奇幻冒险小说，开始吧。"
+
+**story-time-cn** 以"选择你自己的冒险"的形式在对话里讲故事：每段剧情后给出选项，由用户选择推进情节走向，可用预制故事或按框架自定义故事。
 
 ## 设计原则
 

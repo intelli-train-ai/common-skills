@@ -19,3 +19,6 @@
 [submodule "skills/skill-review-github-pr-cn"]
 	path = skills/skill-review-github-pr-cn
 	url = https://github.com/intelli-train-ai/skill-review-github-pr-cn.git
+[submodule "skills/skill-story-time-cn"]
+	path = skills/skill-story-time-cn
+	url = https://github.com/intelli-train-ai/skill-story-time-cn.git
