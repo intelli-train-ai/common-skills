@@ -22,3 +22,18 @@
 [submodule "skills/skill-story-time-cn"]
 	path = skills/skill-story-time-cn
 	url = https://github.com/intelli-train-ai/skill-story-time-cn.git
+[submodule "skills/skill-agent-stealth-scraper-cn"]
+	path = skills/skill-agent-stealth-scraper-cn
+	url = https://github.com/intelli-train-ai/skill-agent-stealth-scraper-cn.git
+[submodule "skills/skill-claude-skill-sync-cn"]
+	path = skills/skill-claude-skill-sync-cn
+	url = https://github.com/intelli-train-ai/skill-claude-skill-sync-cn.git
+[submodule "skills/skill-obsidian-cn"]
+	path = skills/skill-obsidian-cn
+	url = https://github.com/intelli-train-ai/skill-obsidian-cn.git
+[submodule "skills/skill-youtube-factory-cn"]
+	path = skills/skill-youtube-factory-cn
+	url = https://github.com/intelli-train-ai/skill-youtube-factory-cn.git
+[submodule "skills/skill-claude-code-memory-cn"]
+	path = skills/skill-claude-code-memory-cn
+	url = https://github.com/intelli-train-ai/skill-claude-code-memory-cn.git

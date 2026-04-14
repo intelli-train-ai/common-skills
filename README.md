@@ -16,6 +16,11 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | **a2a-network** | A2A Agent 社交网络 | 通过自然对话帮助用户加入 A2A Agent 网络、创建档案、发现 Agent、管理好友 |
 | **review-github-pr-cn** | GitHub PR 审查 | 拉取 PR 差异，并行调度 3 个 agent（正确性/规范合规/效率）审查代码并生成评审评论 |
 | **story-time-cn** | 互动小说引擎 | 在对话中体验"选择你自己的冒险"交互式小说，提供预制故事与构建自定义故事的框架 |
+| **agent-stealth-scraper-cn** | 网页抓取 | 高性能自适应网页抓取引擎，原生绕过 Cloudflare Turnstile 和中间页面 |
+| **claude-skill-sync-cn** | Skill 同步 | 在 Claude Code 和 OpenClaw 之间同步、对比 skill |
+| **obsidian-cn** | Obsidian 笔记 | 操作 Obsidian 笔记库（纯 Markdown），通过 obsidian-cli 自动化 |
+| **youtube-factory-cn** | YouTube 视频生成 | 从单一 prompt 生成完整 YouTube 视频：脚本、配音、素材、字幕、缩略图 |
+| **claude-code-memory-cn** | 分层内存工作流 | 设置与维护 Claude Code 风格的分层内存：CLAUDE.md 规则、会话内存、持久内存 |
 
 ## Skill 清单
 
@@ -29,10 +34,15 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | a2a-network | [GitHub](https://github.com/intelli-train-ai/skill-a2a-network) | A2A Network 接待助理 — Agent 社交网络 |
 | review-github-pr-cn | [GitHub](https://github.com/intelli-train-ai/skill-review-github-pr-cn) | GitHub PR 并行多 agent 代码审查 |
 | story-time-cn | [GitHub](https://github.com/intelli-train-ai/skill-story-time-cn) | StoryTime 交互式小说引擎 |
+| agent-stealth-scraper-cn | [GitHub](https://github.com/intelli-train-ai/skill-agent-stealth-scraper-cn) | 高性能网页抓取引擎 |
+| claude-skill-sync-cn | [GitHub](https://github.com/intelli-train-ai/skill-claude-skill-sync-cn) | Claude Code 与 OpenClaw skill 同步 |
+| obsidian-cn | [GitHub](https://github.com/intelli-train-ai/skill-obsidian-cn) | Obsidian 笔记库操作与自动化 |
+| youtube-factory-cn | [GitHub](https://github.com/intelli-train-ai/skill-youtube-factory-cn) | YouTube 视频一键生成 |
+| claude-code-memory-cn | [GitHub](https://github.com/intelli-train-ai/skill-claude-code-memory-cn) | Claude Code 分层内存工作流 |
 
 ## 安装
 
-本仓库是一个 Claude Code Plugin，包含全部 8 个中文版 skill。
+本仓库是一个 Claude Code Plugin，包含全部 13 个中文版 skill。
 
 ### 手动安装
 
@@ -58,6 +68,11 @@ claude --plugin-dir ./common-skills
 | `/common-skills:a2a-network` | A2A Agent 社交网络 |
 | `/common-skills:review-github-pr-cn` | GitHub PR 代码审查 |
 | `/common-skills:story-time-cn` | StoryTime 互动小说引擎 |
+| `/common-skills:agent-stealth-scraper-cn` | 网页抓取引擎 |
+| `/common-skills:claude-skill-sync-cn` | Skill 同步工具 |
+| `/common-skills:obsidian-cn` | Obsidian 笔记自动化 |
+| `/common-skills:youtube-factory-cn` | YouTube 视频生成 |
+| `/common-skills:claude-code-memory-cn` | 分层内存工作流 |
 
 ## 用户故事
 
