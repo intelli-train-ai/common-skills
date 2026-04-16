@@ -40,3 +40,33 @@
 [submodule "skills/skill-devops-automation-pack-cn"]
 	path = skills/skill-devops-automation-pack-cn
 	url = https://github.com/intelli-train-ai/skill-devops-automation-pack-cn.git
+[submodule "skills/skill-frontend-design-zh"]
+	path = skills/skill-frontend-design-zh
+	url = https://github.com/intelli-train-ai/skill-frontend-design-zh.git
+[submodule "skills/skill-internal-comms-zh"]
+	path = skills/skill-internal-comms-zh
+	url = https://github.com/intelli-train-ai/skill-internal-comms-zh.git
+[submodule "skills/skill-mcp-builder-zh"]
+	path = skills/skill-mcp-builder-zh
+	url = https://github.com/intelli-train-ai/skill-mcp-builder-zh.git
+[submodule "skills/skill-slack-gif-creator-zh"]
+	path = skills/skill-slack-gif-creator-zh
+	url = https://github.com/intelli-train-ai/skill-slack-gif-creator-zh.git
+[submodule "skills/skill-theme-factory-zh"]
+	path = skills/skill-theme-factory-zh
+	url = https://github.com/intelli-train-ai/skill-theme-factory-zh.git
+[submodule "skills/skill-web-artifacts-builder-zh"]
+	path = skills/skill-web-artifacts-builder-zh
+	url = https://github.com/intelli-train-ai/skill-web-artifacts-builder-zh.git
+[submodule "skills/skill-webapp-testing-zh"]
+	path = skills/skill-webapp-testing-zh
+	url = https://github.com/intelli-train-ai/skill-webapp-testing-zh.git
+[submodule "skills/skill-brand-guidelines-zh"]
+	path = skills/skill-brand-guidelines-zh
+	url = https://github.com/intelli-train-ai/skill-brand-guidelines-zh.git
+[submodule "skills/skill-canvas-design-zh"]
+	path = skills/skill-canvas-design-zh
+	url = https://github.com/intelli-train-ai/skill-canvas-design-zh.git
+[submodule "skills/skill-doc-coauthoring-zh"]
+	path = skills/skill-doc-coauthoring-zh
+	url = https://github.com/intelli-train-ai/skill-doc-coauthoring-zh.git

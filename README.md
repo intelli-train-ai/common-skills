@@ -22,6 +22,16 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | **youtube-factory-cn** | YouTube 视频生成 | 从单一 prompt 生成完整 YouTube 视频：脚本、配音、素材、字幕、缩略图 |
 | **claude-code-memory-cn** | 分层内存工作流 | 设置与维护 Claude Code 风格的分层内存：CLAUDE.md 规则、会话内存、持久内存 |
 | **devops-automation-pack-cn** | DevOps 自动化 | 现代部署的完整 DevOps 自动化工具包 |
+| **frontend-design-zh** | 前端设计 | 创建独特的、生产级前端界面，避免千篇一律的 AI 审美风格 |
+| **internal-comms-zh** | 内部沟通 | 帮助撰写内部沟通文档、邮件、公告等企业沟通内容 |
+| **mcp-builder-zh** | MCP 构建器 | 构建和配置 MCP（Model Context Protocol）服务器与工具 |
+| **slack-gif-creator-zh** | Slack GIF 创建 | 在 Slack 中创建和使用 GIF 动图 |
+| **theme-factory-zh** | 主题工厂 | 生成自定义 UI 主题、配色方案和设计系统 |
+| **web-artifacts-builder-zh** | Web 构件构建器 | 构建 Web 应用的各类构件与组件 |
+| **webapp-testing-zh** | Web 应用测试 | 自动化 Web 应用测试、端到端测试与质量保障 |
+| **brand-guidelines-zh** | 品牌规范 | 生成和管理品牌设计规范文档 |
+| **canvas-design-zh** | Canvas 设计 | 基于 Canvas 的可视化设计与图形绘制 |
+| **doc-coauthoring-zh** | 文档协作 | 多人协作文档编写与审阅 |
 
 ## Skill 清单
 
@@ -41,10 +51,20 @@ Common Skills 是一套面向中文用户的 Claude Code Skill 集合，涵盖�
 | youtube-factory-cn | [GitHub](https://github.com/intelli-train-ai/skill-youtube-factory-cn) | YouTube 视频一键生成 |
 | claude-code-memory-cn | [GitHub](https://github.com/intelli-train-ai/skill-claude-code-memory-cn) | Claude Code 分层内存工作流 |
 | devops-automation-pack-cn | [GitHub](https://github.com/intelli-train-ai/skill-devops-automation-pack-cn) | DevOps 部署自动化工具包 |
+| frontend-design-zh | [GitHub](https://github.com/intelli-train-ai/skill-frontend-design-zh) | 生产级前端界面设计 |
+| internal-comms-zh | [GitHub](https://github.com/intelli-train-ai/skill-internal-comms-zh) | 内部沟通文档撰写 |
+| mcp-builder-zh | [GitHub](https://github.com/intelli-train-ai/skill-mcp-builder-zh) | MCP 服务器与工具构建 |
+| slack-gif-creator-zh | [GitHub](https://github.com/intelli-train-ai/skill-slack-gif-creator-zh) | Slack GIF 动图创建 |
+| theme-factory-zh | [GitHub](https://github.com/intelli-train-ai/skill-theme-factory-zh) | UI 主题与设计系统生成 |
+| web-artifacts-builder-zh | [GitHub](https://github.com/intelli-train-ai/skill-web-artifacts-builder-zh) | Web 构件与组件构建 |
+| webapp-testing-zh | [GitHub](https://github.com/intelli-train-ai/skill-webapp-testing-zh) | Web 应用自动化测试 |
+| brand-guidelines-zh | [GitHub](https://github.com/intelli-train-ai/skill-brand-guidelines-zh) | 品牌设计规范文档 |
+| canvas-design-zh | [GitHub](https://github.com/intelli-train-ai/skill-canvas-design-zh) | Canvas 可视化设计 |
+| doc-coauthoring-zh | [GitHub](https://github.com/intelli-train-ai/skill-doc-coauthoring-zh) | 多人文档协作编写 |
 
 ## 安装
 
-本仓库是一个 Claude Code Plugin，包含全部 14 个中文版 skill。
+本仓库是一个 Claude Code Plugin，包含全部 24 个中文版 skill。
 
 ### 手动安装
 
@@ -76,6 +96,16 @@ claude --plugin-dir ./common-skills
 | `/common-skills:youtube-factory-cn` | YouTube 视频生成 |
 | `/common-skills:claude-code-memory-cn` | 分层内存工作流 |
 | `/common-skills:devops-automation-pack-cn` | DevOps 部署自动化 |
+| `/common-skills:frontend-design-zh` | 生产级前端界面设计 |
+| `/common-skills:internal-comms-zh` | 内部沟通文档撰写 |
+| `/common-skills:mcp-builder-zh` | MCP 服务器与工具构建 |
+| `/common-skills:slack-gif-creator-zh` | Slack GIF 动图创建 |
+| `/common-skills:theme-factory-zh` | UI 主题与设计系统生成 |
+| `/common-skills:web-artifacts-builder-zh` | Web 构件与组件构建 |
+| `/common-skills:webapp-testing-zh` | Web 应用自动化测试 |
+| `/common-skills:brand-guidelines-zh` | 品牌设计规范文档 |
+| `/common-skills:canvas-design-zh` | Canvas 可视化设计 |
+| `/common-skills:doc-coauthoring-zh` | 多人文档协作编写 |
 
 ## 用户故事
 
